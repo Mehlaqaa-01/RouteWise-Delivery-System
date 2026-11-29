@@ -3,8 +3,6 @@
 #include <iomanip>
 using namespace std;
 
-//.
-
 const int HASH_SIZE = 1009;
 const int MAX_LOCATIONS = 50;
 const int INF = 1000000000;
@@ -239,7 +237,7 @@ public:
 };
 
 
-// Binary Search Tree (ordered by tracking ID)
+// Binary Search Tree (ordered by tracking ID).
 
 
 class ParcelBST
