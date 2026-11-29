@@ -71,7 +71,7 @@ struct Parcel
 
 // ------------------------------------------------------------
 // Customer list (singly linked list)
-// ------------------------------------------------------------
+// 
 class CustomerManager
 {
     Customer* head;
