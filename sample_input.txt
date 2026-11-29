@@ -1,0 +1,172 @@
+1
+1
+Ali Khan
+03001234567
+Model Town
+1
+2
+Sara Ahmed
+03111234567
+Gulberg
+1
+3
+Usman Raza
+03211234567
+Satellite Town
+2
+T101
+1
+Warehouse
+Airport
+2.5
+3
+2
+T102
+1
+Warehouse
+University
+1.2
+5
+2
+T103
+2
+Warehouse
+Hospital
+4.0
+8
+2
+T104
+2
+Warehouse
+Residential Area
+0.8
+2
+2
+T105
+3
+Warehouse
+Airport
+3.3
+9
+2
+T106
+3
+Warehouse
+Railway Station
+6.0
+1
+2
+T107
+1
+Warehouse
+City Center
+2.0
+8
+2
+T108
+2
+Warehouse
+University
+1.0
+4
+14
+Warehouse
+14
+City Center
+14
+University
+14
+Hospital
+14
+Airport
+14
+Railway Station
+14
+Industrial Area
+14
+Residential Area
+15
+Warehouse
+City Center
+5
+15
+Warehouse
+Industrial Area
+4
+15
+Warehouse
+Railway Station
+8
+15
+City Center
+University
+6
+15
+City Center
+Hospital
+3
+15
+City Center
+Railway Station
+4
+15
+University
+Airport
+7
+15
+Hospital
+Airport
+10
+15
+Hospital
+Residential Area
+5
+15
+Railway Station
+Residential Area
+6
+15
+Industrial Area
+Railway Station
+5
+15
+Residential Area
+Airport
+9
+3
+T105
+4
+T101
+4
+T102
+5
+T103
+5
+T105
+5
+T107
+9
+6
+6
+6
+6
+8
+9
+7
+T107
+10
+12
+13
+16
+Warehouse
+Airport
+17
+Warehouse
+-
+18
+Warehouse
+Airport
+19
+20
+21
+0
