@@ -3,7 +3,7 @@
 #include <iomanip>
 using namespace std;
 
-
+//.
 
 const int HASH_SIZE = 1009;
 const int MAX_LOCATIONS = 50;
