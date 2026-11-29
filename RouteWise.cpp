@@ -68,7 +68,7 @@ struct Parcel
 };
 
 // ------------------------------------------------------------
-// Customer list (singly linked list)
+// Customer list (singly linked list).
 // 
 class CustomerManager
 {
