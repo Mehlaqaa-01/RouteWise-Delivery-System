@@ -52,7 +52,7 @@ struct Parcel
     float weight;
     int priority;            // 1 (low) to 10 (high)
     DeliveryStatus status;
-    int arrivalNumber;       // used to break ties between equal priorities
+    int arrivalNumber;       // used to break ties between equal prioritie
     Parcel* next;
 
     Parcel(string t, int c, string s, string d, float w, int pr)
