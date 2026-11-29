@@ -144,7 +144,7 @@ public:
     }
 };
 
-// Hash table with linear probing
+// Hash table with linear probing.
 // state: 0 = empty, 1 = occupied, 2 = deleted
 
 class HashTable
