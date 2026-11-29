@@ -244,7 +244,7 @@ public:
 
 class ParcelBST
 {
-    struct Node
+    struct  Node
     {
         Parcel* parcel;
         Node* left;
